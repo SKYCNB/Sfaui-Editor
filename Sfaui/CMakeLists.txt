@@ -4,7 +4,6 @@ project(Sfaui VERSION 1.0.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 find_package(SDL3 CONFIG REQUIRED)
 
@@ -40,9 +39,11 @@ add_library(Sfaui SHARED
 
 
 target_include_directories(Sfaui PRIVATE
-     ${CMAKE_SOURCE_DIR}
+    
      ${CMAKE_SOURCE_DIR}/imgui
      ${CMAKE_SOURCE_DIR}/sfaui
+     ${CMAKE_SOURCE_DIR}/sfaui/core
+     ${CMAKE_SOURCE_DIR}/sfaui/views
      ${CMAKE_SOURCE_DIR}/imgui/android
 )
 

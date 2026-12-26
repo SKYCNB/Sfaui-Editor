@@ -1,0 +1,5 @@
+#include "sfaui.h"
+
+SFAUI_RUN_MODE_TYPE SFAUI_RUN_MODE = R_DEFULT;
+
+
